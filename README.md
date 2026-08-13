@@ -82,7 +82,7 @@ For a better development experience, you can also run the project using **VS Cod
 
 The application is deployed and available online:
 
-https://syntecxhub-to-do-list.vercel.app/
+https://sr-to-do-list.vercel.app/
 
 ## 🎯 Learning Outcomes
 
